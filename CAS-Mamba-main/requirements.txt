@@ -1,0 +1,31 @@
+# CAS-Mamba Requirements
+# 安装命令: pip install -r requirements.txt
+
+# ========== 核心依赖 ==========
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ========== 模型相关 ==========
+timm>=0.9.0              # 预训练模型库 (DropPath, trunc_normal_)
+einops>=0.6.0            # 张量重塑
+
+# ========== Mamba SSM ==========
+mamba-ssm>=1.0.0         # 需从源码编译安装
+# 可选：从源码安装以获得更好兼容性
+# git clone https://github.com/state-spaces/mamba.git
+# cd mamba && pip install -e .
+
+# ========== 图像质量评估 ==========
+pytorch-msssim>=1.0.0    # SSIM/MS-SSIM 计算
+
+# ========== 图像处理 ==========
+opencv-python>=4.5.0     # cv2 图像处理
+pillow>=9.0.0            # PIL 图像读取
+
+# ========== 通用工具 ==========
+numpy>=1.20.0
+tqdm>=4.60.0             # 进度条
+
+# ========== 可选依赖 ==========
+# triton>=2.0.0          # 可选：加速 mamba-ssm（需要 CUDA 环境）
+# scipy>=1.7.0           # 可选：科学计算
