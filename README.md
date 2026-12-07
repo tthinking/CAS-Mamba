@@ -25,6 +25,9 @@ python train.py --config main
 python test.py --checkpoint ./checkpoints/model.pth
 ```
 
+The <strong>Trained Model</strong> is [here](https://drive.google.com/file/d/1unpS-IwDOmfthNWA_Gjh3xQlVowRbhn7/view?usp=sharing).
+
+
 ## Cite the paper
 
 If this work is helpful to you, please cite it as:
